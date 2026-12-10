@@ -220,12 +220,16 @@ certifications:
 projects:
     title: Projects
     intro: >
-      Selected projects spanning research, industry, and education.
+      Selected applied projects across industry, product development, and technology leadership.
 
     assignments:
+      - title: "Contraste, Evidence-led Internal Risk Model Validation"
+        link: "https://contraste.fasl-work.com"
+        tagline: "A shared validation workflow for public-data and known-truth risk cases. Release 1.03.001 fixes measured interface and contract issues without changing results; a review aid, not a certification or real-bank assessment."
+
       - title: "OreFlow, a Grinding and Separation Circuit Read as One Balance"
         link: "https://oreflow.ml.fasl-work.com"
-        tagline: "Open mineral-processing workbench that links the stages of a concentrator in one calculation: every stream carries the mass flow of every mineral in 63 size classes plus water, the grinding circuit is closed (an energy-specific population-balance ball mill with Plitt cyclones), separation runs through flotation banks, a gravity bleed, magnetic drums or desliming, and every unit closes within 1e-9. Twelve authored ore and plant cases with 96 variants; a TypeScript port in a Web Worker held to the Python engine within 1e-6 re-solves the circuit on every control change, and its pattern-search optimizer and seeded uncertainty re-run there too; kinetic fits, Sobol sensitivity and five learned surrogates (leave one case out, autoencoder guard) are baked offline. Version 0.06.000 acted on an audit of its own science: grinding energy held to the ore's Bond work index (it had been understated up to 1.9 times) and seven cases re-authored inside the ranges their sources give, every range naming its source. Version 0.07.000 adds 52 real GeoMet ore samples and the hours of an iron-ore plant as sources, with the results as they came out: at the case's operating point the samples are harder than the design ore, the mill runs at installed power and the engine sits 20.4 points below the measured tests (the GeoMet data lane within 5.1 to 5.5 points RMSE), and the previous hour's assay beats every soft-sensor model. 490 Python tests, 323 frontend tests, a 924-check browser gate. Authored scenarios, not a calibrated plant; the measured lanes (HZDR RODARE 336, GeoMet Zenodo 7051975) are kept apart. Part of the Faena hub. MIT."
+        tagline: "Mineral-processing workbench linking crushing, grinding, classification and separation across 12 authored cases and 96 variants. v0.11.001 adds an imported, size-resolved gravity response computed by the engines. Authored cases, not calibrated plants."
 
       - title: "Inverse Earth Studio, a Geophysical Inversion Workbench on Original Synthetic Earths"
         link: "https://geophysics.ml.fasl-work.com"
@@ -233,11 +237,11 @@ projects:
 
       - title: "Neuraxis and reflexmesh, an Event-Driven Software Controller with Learned Metacontrol"
         link: "https://neuraxis.ml.fasl-work.com"
-        tagline: "A fast, typed controller for software, files, tools and agents that recruits slower language-model reasoning only where the outcome justifies it. reflexmesh, public on PyPI from its own repository, owns the Rust/PyO3 admission layer, the typed event model and the learned control; Neuraxis, the private app, does real work on supplied files (verify a software release in nine verified steps, reconcile CSV records, audit sources) with independently checked outputs and the originals untouched. The corrected evaluation, 19,488 episodes, does not establish learned superiority: M12 reached 1,160 of 1,200 core successes against 1,200 of 1,200 for the exact baseline, both fitted allocation gates chose never to defer, and four fixed gates matched it. A harder 1,536-episode semantic-transfer lane does not establish it either: always-planner verified 38 of 128 episodes and M12 18, and a held-out routing gate never delegated. No AGI or biological claim; the first version was rejected and rebuilt."
+        tagline: "Three accountable file-workflow tasks: verify a software release, reconcile CSV records and audit sources. The corrected benchmark does not establish learned superiority; 0.02.022 updates the report citation only."
 
       - title: "Fragmenta, Blast Fragmentation Prediction Where the Learned Arms Explain Nothing on an Unseen Site"
         link: "https://fragmenta.fasl-work.com"
-        tagline: "Twelve arms (six classical closed forms from Kuznetsov to two published regressions, six learned from a Levenberg-Marquardt network to gradient boosting and a stack) predict the mean fragment size of a bench blast over sixteen cases from 116 published blasts, scored under three split protocols. The headline is negative and on the front page: under leave-one-site-out not one learned arm explains any variance (best -0.034 against a null at -0.216), while the two fixed-coefficient arms, the published regression at 0.802 and Kuznetsov at 0.311, are the only positives; the kill criterion written before the run fired. Engine blastfrag published separately on PyPI; reproducibility stated as measured (byte-identical within an environment, better than 3e-08 relative across operating systems). Part of the Faena hub; lifecycle building. MIT."
+        tagline: "Twelve classical and learned methods score 16 blast cases under three splits. On unseen sites the learned methods do not beat the null; v0.11.001 makes both refuted proposed methods visible, with benchmark values unchanged."
 
       - title: "Floraria, a Continuous Botanical Scene from Museum Scans to Cells"
         link: "https://floraria.fasl-work.com"
@@ -349,7 +353,7 @@ projects:
 
       - title: "ChancaDEM, Crusher-Comminution Studio (Population-Balance Engine)"
         link: "https://chancadem.fasl-work.com"
-        tagline: "In-browser crusher-comminution studio: a pure-TypeScript closed-form engine (Whiten population balance solved live by LU + Evertsson capacity + Bond power) computes product gradation, throughput and power in sub-millisecond, with the secondary-cone lane calibrated to 10 published HP500 surveys (leave-one-out MAPE 12.09% beating both negative controls). Despite the name it does NOT run DEM, the 3D chamber is a kinematic animation. Part of the Faena hub."
+        tagline: "Live Whiten population-balance crusher calculations plus nine replayable particle runs produced with CrushDEM 0.9.1. Escaped spheres are excluded from product and throughput; calibration remains limited to ten published HP500 surveys."
 
       - title: "CoreLog Vision, Drill-Core Logging & Lithology Classification Workbench"
         link: "https://corelog.fasl-work.com"
@@ -519,9 +523,9 @@ projects:
         link: "https://github.com/fsantibanezleal/UDEC_Haptic_SIM"
         tagline: "Octree collision detection and spring-damper force feedback for virtual object interaction via Three.js and WebSocket."
 
-      - title: Dynamic Holographic Optical Tweezers
+      - title: "DinHot, Holography Studio for Programmable Light Fields"
         link: "https://github.com/fsantibanezleal/CEFOP_DinHot"
-        tagline: "Real-time holographic phase mask computation for optical particle trapping using the Gerchberg-Saxton algorithm."
+        tagline: "DinHot 0.02.004 compares optical-trap designs across 14 synthetic cases and 24 methods. Its 1,404 benchmark rows enforce execution budgets; outputs are simulated, not physical instrument measurements."
 
       - title: Dual Photography Lab
         link: "https://github.com/fsantibanezleal/FASL_Coding_DualFotography"
@@ -631,10 +635,6 @@ oss:
       - title: SCIAN_EVL_SpherSIM
         link: "https://github.com/fsantibanezleal/SCIAN_EVL_SpherSIM"
         tagline: "3D simulation of DFC collective migration on spherical embryo surface."
-
-      - title: CEFOP_DinHot
-        link: "https://github.com/fsantibanezleal/CEFOP_DinHot"
-        tagline: "Dynamic Holographic Optical Tweezers with Gerchberg-Saxton algorithm."
 
       - title: Dual Photography Lab
         link: "https://github.com/fsantibanezleal/FASL_Coding_DualFotography"
