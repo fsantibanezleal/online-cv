@@ -525,7 +525,7 @@ projects:
 
       - title: "DinHot, Holography Studio for Programmable Light Fields"
         link: "https://github.com/fsantibanezleal/CEFOP_DinHot"
-        tagline: "DinHot 0.02.004 compares optical-trap designs across 14 synthetic cases and 24 methods. Its 1,404 benchmark rows enforce execution budgets; outputs are simulated, not physical instrument measurements."
+        tagline: "DinHot 0.02.008 compares optical-trap designs across 14 synthetic cases and 24 methods. Its 1,404 benchmark rows enforce execution budgets; outputs are simulated, not physical instrument measurements."
 
       - title: Dual Photography Lab
         link: "https://github.com/fsantibanezleal/FASL_Coding_DualFotography"
@@ -582,11 +582,15 @@ oss:
 
       - title: "milldem (PyPI)"
         link: "https://pypi.org/project/milldem/"
-        tagline: "Published Python package: cross-platform soft-sphere discrete-element simulation of tumbling-mill charge motion and power. The engine of ChancaDEM."
+        tagline: "Published Python package: cross-platform soft-sphere discrete-element simulation of tumbling-mill charge motion and power. Consumed by ChargeCascade; ChancaDEM uses CrushDEM."
+
+      - title: "crushdem (PyPI)"
+        link: "https://pypi.org/project/crushdem/"
+        tagline: "Published Python package (0.10.0): soft-sphere discrete-element engine for crusher-jaw particle studies. New optional lab-jaw energy/work parameters are opt-in; defaults preserve 0.9.1 runs. ChancaDEM 0.18.000 replay records were baked with 0.9.1; later development studies use 0.10.0."
 
       - title: "blastfrag (PyPI)"
         link: "https://pypi.org/project/blastfrag/"
-        tagline: "Published Python package: blast-fragmentation prediction from a bench pattern, the published ladder from Kuz-Ram to stacking ensembles, scored on real measured blasts with variance explained named as such. The engine of Fragmenta, consumed from PyPI since 0.04.005."
+        tagline: "Published Python package (0.6.0): blast-fragmentation prediction from measured blasts with explicit random, published-holdout and leave-one-site-out protocols. Adds proposed shrunk-anchor and transfer variants; their site-held-out scores do not establish broad cross-site superiority. Used by Fragmenta."
 
       - title: "fracpta (PyPI)"
         link: "https://pypi.org/project/fracpta/"
